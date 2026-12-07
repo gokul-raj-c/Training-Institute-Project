@@ -1,0 +1,250 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "roles": [
+                "admin",
+                "student",
+                "faculty"
+            ],
+            "patterns": [
+                "hi",
+                "hello",
+                "hey",
+                "good morning",
+                "good afternoon",
+                "good evening"
+            ],
+            "responses": [
+                "Hello! Welcome to Student Management System.",
+                "Hi! How can I assist you today?",
+                "Welcome! What can I help you with?"
+            ]
+        },
+        {
+            "tag": "bot_identity",
+            "roles": [
+                "admin",
+                "student",
+                "faculty"
+            ],
+            "patterns": [
+                "who are you",
+                "what are you",
+                "what is your name",
+                "tell me about yourself",
+                "are you a chatbot"
+            ],
+            "responses": [
+                "I am the Student Management System virtual assistant. I can help you with system-related queries.",
+                "I am your virtual assistant, here to help you navigate the Student Management System.",
+                "I am an NLP-based chatbot designed to assist administrators, students and faculty."
+            ]
+        },
+        {
+            "tag": "goodbye",
+            "roles": [
+                "admin",
+                "student",
+                "faculty"
+            ],
+            "patterns": [
+                "bye",
+                "goodbye",
+                "see you",
+                "exit",
+                "quit"
+            ],
+            "responses": [
+                "Goodbye! Have a great day.",
+                "Thank you for using Student Management System."
+            ]
+        },
+        {
+            "tag": "thanks",
+            "roles": [
+                "admin",
+                "student",
+                "faculty"
+            ],
+            "patterns": [
+                "thanks",
+                "thank you",
+                "thank you so much",
+                "appreciate your help"
+            ],
+            "responses": [
+                "You're welcome!",
+                "Happy to help!",
+                "Glad I could assist you."
+            ]
+        },
+        {
+            "tag": "help",
+            "roles": [
+                "admin",
+                "student",
+                "faculty"
+            ],
+            "patterns": [
+                "help me",
+                "what can you do",
+                "how can you help me",
+                "show available options"
+            ],
+            "responses": [
+                "I am your Student Management System assistant. Ask me about the features available to your account."
+            ]
+        },
+        {
+            "tag": "admin_active_students",
+            "roles": [
+                "admin"
+            ],
+            "patterns": [
+                "how many active students are there",
+                "show active students",
+                "total active students",
+                "number of active students",
+                "active student count"
+            ],
+            "responses": [
+                "Let me retrieve the active student statistics."
+            ]
+        },
+        {
+            "tag": "admin_inactive_students",
+            "roles": [
+                "admin"
+            ],
+            "patterns": [
+                "how many inactive students are there",
+                "show inactive students",
+                "total inactive students",
+                "number of inactive students",
+                "inactive student count"
+            ],
+            "responses": [
+                "Let me retrieve the inactive student statistics."
+            ]
+        },
+        {
+            "tag": "admin_student_management",
+            "roles": [
+                "admin"
+            ],
+            "patterns": [
+                "student management",
+                "how to manage students",
+                "what can I do with students",
+                "student management options"
+            ],
+            "responses": [
+                "You can add, view, search, update and delete student records through Student Management."
+            ]
+        },
+        {
+            "tag": "admin_faculty_management",
+            "roles": [
+                "admin"
+            ],
+            "patterns": [
+                "faculty management",
+                "how to manage faculty",
+                "faculty options"
+            ],
+            "responses": [
+                "You can register, view, update and delete faculty records."
+            ]
+        },
+        {
+            "tag": "admin_course_management",
+            "roles": [
+                "admin"
+            ],
+            "patterns": [
+                "course management",
+                "how to manage courses",
+                "course options"
+            ],
+            "responses": [
+                "You can add, view, update and delete courses."
+            ]
+        },
+        {
+            "tag": "admin_student_count",
+            "roles": [
+                "admin"
+            ],
+            "patterns": [
+                "total students",
+                "how many students are registered",
+                "student count",
+                "number of students"
+            ],
+            "responses": [
+                "Let me retrieve the student statistics."
+            ]
+        },
+        {
+            "tag": "student_profile",
+            "roles": [
+                "student"
+            ],
+            "patterns": [
+                "my profile",
+                "show my details",
+                "view my profile",
+                "personal information"
+            ],
+            "responses": [
+                "You can view your personal information using the View Profile option."
+            ]
+        },
+        {
+            "tag": "student_course",
+            "roles": [
+                "student"
+            ],
+            "patterns": [
+                "my course",
+                "which course am I enrolled in",
+                "show my course details",
+                "course information"
+            ],
+            "responses": [
+                "You can check your enrolled course details in the Student Dashboard."
+            ]
+        },
+        {
+            "tag": "student_fees",
+            "roles": [
+                "student"
+            ],
+            "patterns": [
+                "my fees",
+                "pending fees",
+                "how much fees are remaining",
+                "show my fee details"
+            ],
+            "responses": [
+                "You can check your course fees, paid fees and pending balance in your profile."
+            ]
+        },
+        {
+            "tag": "faculty_help",
+            "roles": [
+                "faculty"
+            ],
+            "patterns": [
+                "faculty help",
+                "what can I do",
+                "faculty options",
+                "show my options"
+            ],
+            "responses": [
+                "I can help you with faculty-related information and available features."
+            ]
+        }
+    ]
+}
